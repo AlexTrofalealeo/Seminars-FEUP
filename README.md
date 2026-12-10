@@ -4,7 +4,7 @@
 
 ## Modules
 
-### [RDM (Research Data Management)](./RDM)
+### [RDM (Research Data Management)](https://gitlab.up.pt/up202108671/unesco-whc-sites)
 
 > This project develops a **Metadata Application Profile (MAP)** for UNESCO World Heritage Sites, following the FAIR principles (Findable, Accessible, Interoperable, Reusable) for Research Data Management. The work involves designing a custom RDF vocabulary to describe World Heritage Sites, creating SHACL shapes for data validation, and transforming the original UNESCO CSV dataset into validated RDF/Turtle format. The pipeline covers the full data lifecycle: data cleaning and enrichment of the raw CSV dataset, definition of a domain-specific ontology with classes and properties (including site category, region, UNESCO criteria, danger status, transboundary status, area, and justification), SHACL-based constraint validation ensuring data quality and consistency, and publication of the final knowledge graph as linked data.
 >
