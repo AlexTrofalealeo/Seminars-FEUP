@@ -1,0 +1,3 @@
+[submodule "RDM"]
+	path = RDM
+	url = https://gitlab.up.pt/up202108671/unesco-whc-sites.git
